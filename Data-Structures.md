@@ -6,3 +6,9 @@ As long as the software is in a valid state there is a 1-to-1 correspondence bet
    * x : translation measured rightwards (east) from the left (west) side of the image
    * y : translation measured downwards (south) from the top (north) of the image
 * dimensions : JSON array storing the dimensions of the tile (in unrotated coordinates)
+   * x : east-west/length
+   * y : north-south/width
+* theta : rotation angle (positive is clockwise)
+* color : what HTML recognized color to render the tile
+* userRef : Field provided with the intention of allowing the user to assign an alphanumeric code for distinguishing the individual tile, e.g. 'Ex-129' for Exhibitor #129
+* userLabel : Field provided with the intention of allowing the user to provide a brief descriptive designation, e.g. 'First Aid Station'
