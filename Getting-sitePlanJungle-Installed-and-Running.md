@@ -7,8 +7,8 @@
 * The client command terminal relays to a parser.  That parser is generated at compile time by the pegjs compiler from the `user_command_grammar.pegjs` source file.
 
 ## Known functional deployments:
-1.  Client and server on a 2015 MacBook Pro with Node v6.9.2, mongod v3.2.11
-1.  Heroku (free plan) with the mLab MongoDB add-on also makes a viable server
+1.  Client and server on a 2015 MacBook Pro with Node v6.9.2 and mongod v3.2.11
+1.  Heroku (free plan) with the mLab MongoDB add-on
 
 ## Things you will need in order to get your install working
 * A working MongoDB installation.
