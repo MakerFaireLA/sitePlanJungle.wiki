@@ -13,8 +13,8 @@
 ## Things you will need in order to get your install working
 * A working MongoDB installation.
 * A `.env` file with entries that point the server to a running instance of that MongoDB installation.  That `.env` file must have entries with appropriately filled in right hand sides.
-** `MONGODB_URI=mongodb://localhost:27017/sitePlanJungle`
-** `MONGODB_COLLECTION=testbed`
+    * `MONGODB_URI=mongodb://localhost:27017/sitePlanJungle`
+    * `MONGODB_COLLECTION=testbed`
 * Start up your server (e.g. `> node server.js`).
 * point your browser at `http://localhost:8080`
 
