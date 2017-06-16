@@ -1,3 +1,6 @@
+## Mouse
+* The mouse allows you to reposition tiles by dragging them.  When you drop a tile its new position is immediately reported to the server and recorded by the database.  Other users will also see that tile's location update as the server will relay the signal.
+
 ## Keyboard Shortcuts
 * ctrl-w : nudge tile 1 px north
 * ctrl-s : nudge tile 1 px south
